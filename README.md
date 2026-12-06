@@ -1,10 +1,20 @@
-# Smart Factory — local backend (IRIV PiControl)
+# Smart Factory — local backend
 
-Express API + MongoDB + systemd service that runs on the IRIV PiControl.
-This is the **source of truth** of the Smart Factory Quality & Inventory
-Ecosystem (BBN31704 / BBN31804).
+[![Version](https://img.shields.io/github/v/tag/SyafiqAdam-03/smart-factory-local?label=version&color=0e8a16)](https://github.com/SyafiqAdam-03/smart-factory-local/tags)
+[![Node](https://img.shields.io/badge/Node.js-18-339933?logo=node.js&logoColor=white)](#)
+[![MongoDB](https://img.shields.io/badge/MongoDB-4.4-47A248?logo=mongodb&logoColor=white)](#)
+[![Platform](https://img.shields.io/badge/platform-IRIV%20PiControl%20CM4-blue)](#)
 
-```
+Express API + MongoDB + systemd service running on the IRIV PiControl. This is
+the **source of truth** for the **Smart Factory Quality & Inventory
+Ecosystem**, a UTHM final-year project (BBN31704 / BBN31804).
+
+> **Part of a three-repository project**
+> [`smart-factory-nodered`](https://github.com/SyafiqAdam-03/smart-factory-nodered) ·
+> [`smart-factory-local`](https://github.com/SyafiqAdam-03/smart-factory-local) ·
+> [`smart-factory-cloud`](https://github.com/SyafiqAdam-03/smart-factory-cloud)
+
+```text
 Node-RED  ->  this API (:4000)  ->  MongoDB (main)  ->  Supabase (copy)
               mobile app / web dashboard talk to this API only
 ```
@@ -137,3 +147,8 @@ Do not expose this API or port 1880 to the internet. Do not commit `.env`.
 - QC re-testing is allowed on any delivery, including `released`.
 - Supabase is a copy only; rows have gone missing before and were fixed
   with `resync.js` + `sync.sh`.
+
+## Versioning
+
+Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in
+[CHANGELOG.md](CHANGELOG.md).
