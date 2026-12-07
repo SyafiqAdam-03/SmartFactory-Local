@@ -5,9 +5,11 @@ the simulated factory floor to the cloud copy.
 
 Two versions of the same picture:
 
-- [`workflow.svg`](workflow.svg) — one-page architecture diagram, drop it
-  straight into a report or slide deck.
-- This file — Mermaid diagrams that render on GitHub and stay editable.
+![System architecture](workflow.svg)
+
+*`workflow.svg` — one-page architecture diagram, drop it straight into a
+report or slide deck. This file has Mermaid diagrams that render on GitHub and
+stay editable.*
 
 ---
 
