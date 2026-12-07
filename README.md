@@ -39,6 +39,8 @@ Node-RED  ->  this API (:4000)  ->  MongoDB (main)  ->  Supabase (copy)
 | `.env` | **secrets — never committed** (see `.env.example`) |
 | `scripts/` | demo / reset / sync / user helpers |
 | `systemd/smart-factory-api.service` | service unit |
+| `docs/WORKFLOW.md` | end-to-end workflow, quality gate and role matrix (Mermaid) |
+| `docs/workflow.svg` | one-page architecture diagram for reports and slides |
 
 ## Setup
 
