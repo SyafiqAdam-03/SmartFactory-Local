@@ -19,6 +19,13 @@ Node-RED  ->  this API (:4000)  ->  MongoDB (main)  ->  Supabase (copy)
               mobile app / web dashboard talk to this API only
 ```
 
+## System architecture
+
+![System architecture](docs/workflow.svg)
+
+The end-to-end workflow, including the quality gate, the photo upload path and
+the role matrix, is in [docs/WORKFLOW.md](docs/WORKFLOW.md).
+
 ## Requirements
 
 - Debian 11 aarch64 (IRIV PiControl CM4), Node.js 18, Docker 20.10
